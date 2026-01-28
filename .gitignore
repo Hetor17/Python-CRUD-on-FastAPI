@@ -1,0 +1,25 @@
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Dependencias
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Base de datos
+*.db
+*.sqlite3
